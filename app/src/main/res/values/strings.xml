@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">ShopVisit</string>
+    <string name="today_title">Today’s visits</string>
+    <string name="today_date_pattern">EEEE, d MMMM</string>
+    <string name="demo_menu_label">Demo: simulate offline</string>
+    <string name="demo_menu_label_state">Demo: simulate offline, %1$s</string>
+    <string name="demo_state_on">on</string>
+    <string name="demo_state_off">off</string>
+    <string name="more_options">More options</string>
+    <string name="offline_banner">Offline. Visits are saved on this phone.</string>
+    <string name="all_visits_synced">All visits synced</string>
+    <string name="saved_safely_on_phone">Saved safely on this phone</string>
+    <string name="sync_now">Sync now</string>
+    <string name="log_visit">Log visit</string>
+    <string name="empty_visits_title">No visits yet</string>
+    <string name="empty_visits_message">Log your first shop visit of the day</string>
+    <string name="storefront_description">Shop</string>
+    <string name="sync_status_synced">Synced</string>
+    <string name="sync_status_pending">Pending</string>
+    <string name="sync_status_retrying">Retrying</string>
+    <string name="outcome_order_placed">Order placed</string>
+    <string name="outcome_no_order">No order</string>
+    <string name="outcome_shop_closed">Shop closed</string>
+    <string name="outcome_chip_description">%1$s outcome</string>
+    <string name="visit_saved">Visit saved</string>
+
+    <!-- Log visit -->
+    <string name="log_visit_title">Log a visit</string>
+    <string name="navigate_back">Back</string>
+    <string name="shop_name_label">Shop name</string>
+    <string name="field_required">Required</string>
+    <string name="outcome_section_title">How did it go?</string>
+    <string name="outcome_order_placed_hint">The shop placed an order</string>
+    <string name="outcome_no_order_hint">Met the owner, no order today</string>
+    <string name="outcome_shop_closed_hint">Couldn’t meet anyone</string>
+    <string name="note_label">Note</string>
+    <string name="note_placeholder">Anything to follow up on?</string>
+    <string name="note_optional">Optional</string>
+    <string name="note_counter">%1$d/%2$d</string>
+    <string name="save_visit">Save visit</string>
+    <string name="saving_visit">Saving…</string>
+    <string name="error_shop_name_required">Enter the shop name</string>
+    <string name="error_save_failed">Couldn’t save this visit. Please try again.</string>
+    <plurals name="today_visit_count">
+        <item quantity="one">Today · %1$d visit</item>
+        <item quantity="other">Today · %1$d visits</item>
+    </plurals>
+    <plurals name="visits_waiting_to_sync">
+        <item quantity="one">%1$d visit waiting to sync</item>
+        <item quantity="other">%1$d visits waiting to sync</item>
+    </plurals>
+</resources>
